@@ -7,12 +7,15 @@ Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 ## Kids
 
 - [[Big Kid]]: My daughter, 8 as of 2026-11. Stage, interests, what's hard and what works.
-- [[Little Kid]]: My son, 3 as of 2026-11. Stage, interests, what's hard and what works.
+- [[Little Kid]]: My son, 3 as of 2026-11. Sweet, silly, talkative preschooler. Stubborn streak, mealtimes and getting dressed are hard right now.
 - [[Siblings]]: How they get along, fights, fairness and one-on-one time.
 
 ## Topics
 
-_None yet._
+- [[Big Feelings]]: Whining, meltdowns, stubbornness and perfectionism, and what we've tried.
+- [[Daily Routines]]: Our weekday rhythm, mornings, getting dressed and evenings.
+- [[Food and Mealtimes]]: Sitting for family dinner and picky moments.
+- [[Sleep]]: Bedtimes, naps, staying in the room, early wake-ups.
 
 ## Strategies
 

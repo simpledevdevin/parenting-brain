@@ -15,3 +15,12 @@
 - Created [[Resources]]: one line per video or article (link, short title, one-sentence takeaway), grouped into Sleep, Discipline and behavior, Big feelings, Milestones and development, Siblings, and Other. Example entry format at the top.
 - Default is link plus takeaway; full transcripts or summaries only for favorites, via `raw-sources/`.
 - Updated `wiki/index.md`, `README.md` and `CLAUDE.md`.
+
+## [2026-12-03] build | Dad's interview about Little Kid
+- Interviewed Dad (2026-12-02, evening) about [[Little Kid]]: personality, interests, strengths, preschool schedule, sleep, what's hard and what he loves about him. Mom's interview still to come; notes are tagged "Dad's interview".
+- Rewrote [[Little Kid]] with the results.
+- Created topic pages: [[Sleep]], [[Food and Mealtimes]], [[Big Feelings]], [[Daily Routines]]. Each has a "What we've seen at home" section and open questions; expert sections are empty until sources are added.
+- Filled in parts of `user.md` (two parents, weekday rhythm, Little Kid's bedtime).
+- Updated `wiki/index.md`.
+- Big Kid interview started but paused; her page is unchanged.
+- No identifying details were shared, nothing redacted.
