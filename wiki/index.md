@@ -1,0 +1,35 @@
+# Wiki Index
+
+Every page in the wiki, grouped by category. Last updated 2026-12-03.
+
+Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
+
+## Kids
+
+- [[Big Kid]]: My daughter, 8 as of 2026-11. Stage, interests, what's hard and what works.
+- [[Little Kid]]: My son, 3 as of 2026-11. Stage, interests, what's hard and what works.
+- [[Siblings]]: How they get along, fights, fairness and one-on-one time.
+
+## Topics
+
+_None yet._
+
+## Strategies
+
+_None yet._
+
+## Milestones
+
+_None yet._
+
+## Activities and ideas
+
+_None yet._
+
+## Resources
+
+- [[Resources]]: Saved videos, articles and links by topic (sleep, behavior, feelings, milestones, siblings, other), each with a one-line takeaway.
+
+## Sources
+
+_None yet. Add files to `raw-sources/` and ask me to ingest them._
