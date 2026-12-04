@@ -10,6 +10,13 @@ Weekday and weekend rhythms, mornings, getting dressed, transitions and evenings
 - **Later afternoon:** Outside play and snacks.
 - **3:45 to 4 pm:** [[Big Kid]] gets home and the evening starts: dinner, bath, bedtime. See [[Sleep]].
 
+## Big Kid's week (as of 2026-12, Dad's interview)
+
+- Home from school around 3:45 to 4 pm.
+- Wednesday: choir. Thursday: soccer (season mostly over).
+- Monday, Tuesday, Friday: no after-school activities.
+- Bed at 8 pm, then reading in bed. See [[Sleep]].
+
 ## What's hard
 
 - 2026-12-02 (Little Kid, age 3): Stubborn about getting dressed in the morning.
@@ -18,4 +25,4 @@ Weekday and weekend rhythms, mornings, getting dressed, transitions and evenings
 ## Not yet captured
 
 - Weekends.
-- Big Kid's school day, activities (choir, piano, soccer, drama) and bedtime.
+- Big Kid's mornings and school-day routine.

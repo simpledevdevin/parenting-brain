@@ -12,8 +12,9 @@
 ## Our Family Rhythm
 
 - **Weekdays (as of 2026-12):** Little Kid has preschool Mon to Thu, 9 am to noon, then nap (if he'll take it), quiet time, outside play and snacks at home with Mom. Big Kid gets home around 3:45 to 4 pm, then dinner, bath and bed.
-- **Bedtimes:** Little Kid around 7:30 to 8 pm, up around 7 am.
-- _Fill in: weekends, Big Kid's school day, activities and bedtime._
+- **Bedtimes:** Little Kid around 7:30 to 8 pm, up around 7 am. Big Kid in bed at 8 pm, then reads.
+- **Big Kid's activities:** choir Wednesdays, soccer Thursdays (season mostly over).
+- _Fill in: weekends._
 
 ## Current Challenges
 

@@ -17,11 +17,17 @@ _No sources yet._
 
 ### Big Kid (8)
 
-- Leans perfectionist and can be impatient and bossy with [[Little Kid]] (from her page). What frustration looks like for her: _not yet captured._
+- 2026-12-03 (age 8), Dad's interview:
+  - Leans perfectionist. Gets frustrated when something is hard: a challenging piano song, or a test she knows she isn't acing. Test stress too.
+  - Dad's read: so few things have been hard for her that struggling feels like failing.
+  - What helps at the piano: playing a pretty tune she made up, which she says calms her. Less clear what helps with tests, since those happen at school.
+  - Can pout, whine, and argue with [[Little Kid]] at his level.
+  - Goal: help her recognize when she's sliding into it, regulate, and get out of it sooner.
 
 ## Open questions
 
 - What helps Little Kid turn it around once he's dug in?
-- What does Big Kid's perfectionism look like when something isn't going right?
+- How to help Big Kid see hard things and mistakes as part of learning, not failing.
+- What helps her with test stress? (Ask Mom, and maybe her teacher, in role terms only.)
 
 Related: [[Siblings]], [[Food and Mealtimes]]

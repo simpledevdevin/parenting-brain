@@ -4,13 +4,32 @@ Alias for my daughter, my older kid. 8 as of 2026-11. She/her. See the privacy r
 
 Sibling: [[Little Kid]] · How they get along: [[Siblings]]
 
+_Notes from Dad's interview on 2026-12-03 are tagged "Dad's interview". Mom's perspective still to come._
+
 ## Right now
 
-- **Stage:** 
-- **Temperament:** Intelligent, thoughtful, leans toward perfectionist, is driven and focused, has a silly side, 
-- **Interests:**  loves to read, does choir and loves it, plays the piano and likes it, does soccer, likes it. Doesn't appear to be a passion quite yet but seems to maybe gradually be growing into something she's liking more and more. Very artistic, very expressive. In the drama club at her school, enjoys acting. 
-- **What's hard:** has a perfectionist mentality, can be bossy and impatient with her sibling. See [[Big Feelings]] and [[Siblings]].
-- **What works:** _Not yet captured._
+- **Stage:** School-age, 8. Busy with music, reading and school activities.
+- **Temperament:** Intelligent, thoughtful, driven and focused. Leans perfectionist. Confident. Has a silly side, and her humor is getting more mature.
+- **Strengths:** Confident. A big reader. Caring, protective and nurturing big sister. Fun to talk to and connect with. Very artistic and expressive.
+- **Interests:** Reading (especially in bed with a flashlight). Choir, which she loves. Piano, which she likes. Drama club and acting. Soccer, which she's growing to like more.
+- **What's hard:**
+  - Frustration when something is hard, like a challenging piano song or a test she knows she isn't acing. See [[Big Feelings]].
+  - Test stress. Dad's read: she's smart enough that few things have been hard for her, so struggling feels like failing.
+  - Correcting and bossing [[Little Kid]] when play isn't going her way or he says something "wrong". See [[Siblings]].
+  - Pouting, whining, and arguing with her brother at his level.
+  - Staying up too late reading. See [[Sleep]].
+- **What works:**
+  - Piano: she calms herself by playing a pretty tune she made up.
+  - Make-believe play with her brother, outside or in their room.
+  - Connecting over shared books, movies, TV shows and jokes.
+- **Goals (next few months):** Help her notice when she's sliding into pouting, whining or fighting with her brother, regulate, and find her way out of it sooner.
+
+## Weekly rhythm (as of 2026-12)
+
+- Home from school around 3:45 to 4 pm.
+- Wednesday: choir. Thursday: soccer (season mostly over).
+- Monday, Tuesday, Friday: no after-school activities.
+- Bed at 8 pm, then reading in bed. See [[Daily Routines]].
 
 ## Strategies tried
 
@@ -18,4 +37,8 @@ _None yet. Each strategy page links back here._
 
 ## Notes over time
 
-_Dated notes go here, newest first, e.g. `2026-11-30 (age 8):`._
+- 2026-12-03 (age 8): Dad's interview. Goal: help her recognize and regulate pouting, whining and fighting with her brother, and get out of it sooner.
+- 2026-12-03 (age 8): Dad's interview. What Dad loves most: her confidence, her reading, her caring and protective side with her brother, and how fun she is to talk to. They now share books, movies, shows and jokes.
+- 2026-12-03 (age 8): Dad's interview. In bed at 8 pm and reads in bed; often stays up too late reading with a flashlight when nobody reminds her to stop.
+- 2026-12-03 (age 8): Dad's interview. Gets frustrated when something is hard (tough piano songs, tests she isn't acing). Calms herself at the piano by playing a tune she made up. Less clear what helps with tests, since those happen at school.
+- 2026-12-03 (age 8): Dad's interview. With [[Little Kid]]: corrective and bossy when play isn't going her way or he says something not quite right, even after being told he's just 3. Plays well with him in make-believe games.

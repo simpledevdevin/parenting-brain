@@ -24,3 +24,8 @@
 - Updated `wiki/index.md`.
 - Big Kid interview started but paused; her page is unchanged.
 - No identifying details were shared, nothing redacted.
+
+## [2026-12-04] build | Dad's interview about Big Kid
+- Interviewed Dad (2026-12-03, evening) about [[Big Kid]]: frustration and perfectionism, what calms her, how she is with her brother, weekly schedule, sleep, what's going well and goals.
+- Rewrote [[Big Kid]]. Added her notes to [[Siblings]], [[Big Feelings]], [[Sleep]] and [[Daily Routines]]. Updated `wiki/index.md` summaries.
+- Mom's interview still to come. No identifying details shared, nothing redacted.
