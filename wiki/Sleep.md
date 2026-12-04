@@ -17,6 +17,8 @@ _No sources yet. Add one to `raw-sources/` to fill this in._
   - Nap after preschool if he'll take it; not a sure thing anymore. Quiet time after.
   - Goal: get him to sleep in a little later.
 
+- 2026-12-04 (age 3), Mom's interview: He's fine when he wakes from a nap. The hard part of the afternoon comes later, after his sister gets home, so the nap doesn't seem to be the cause. Some days he refuses the nap.
+
 ### Big Kid (8)
 
 - 2026-12-03 (age 8), Dad's interview:

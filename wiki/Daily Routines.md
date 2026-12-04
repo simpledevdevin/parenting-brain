@@ -22,6 +22,8 @@ Weekday and weekend rhythms, mornings, getting dressed, transitions and evenings
 - 2026-12-02 (Little Kid, age 3): Stubborn about getting dressed in the morning.
 - 2026-12-02 (Little Kid, age 3): Sitting down for family dinner. See [[Food and Mealtimes]].
 
+- 2026-12-04 (Little Kid, age 3), Mom's interview: Afternoons are usually fine after his nap; about 4 pm to bedtime, once [[Big Kid]] is home, is the tricky stretch. See [[Siblings]].
+
 ## Not yet captured
 
 - Weekends.

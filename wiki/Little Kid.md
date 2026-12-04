@@ -4,7 +4,7 @@ Alias for my son, my younger kid. 3 as of 2026-11. He/him. See the privacy rules
 
 Sibling: [[Big Kid]] · How they get along: [[Siblings]]
 
-_Most of this page comes from Dad's interview on 2026-12-02. Mom's perspective still to come._
+_From Dad's interview (2026-12-02) and Mom's interview (2026-12-04, in progress). Each note says whose view it is._
 
 ## Right now
 
@@ -32,6 +32,10 @@ Bed around 7:30 to 8 pm, up around 7 am. Stays in his room 70 to 80% of nights. 
 _None yet. Each strategy page links back here._
 
 ## Notes over time
+
+- 2026-12-04 (age 3): Mom's interview. A good afternoon: he naps or has quiet time, then plays with Mom or on his own, isn't easily irritated, and can focus on a task.
+- 2026-12-04 (age 3): Mom's interview. A hard afternoon: tantrums, refusing to nap, very needy, lots of whining. Once [[Big Kid]] gets home: fighting, doing little things to upset her, or overreacting to what she does to get a reaction.
+- 2026-12-04 (age 3): Mom's interview. He's fine when he wakes from his nap; the tricky stretch is about 4 pm to bedtime, and Mom thinks the biggest part is his sister getting home. He wants to interact with her, but if she meets him with an eye roll or an annoyed voice, it snowballs and they go back and forth. See [[Siblings]].
 
 - 2026-12-02 (age 3): Dad's interview. On a good day he's really sweet and affectionate, plays on his own, sings to himself and talks a lot. What Dad loves most: his affection, dancing and singing, how smart he is and how much he likes to learn, his silliness, reading together, wrestling, and his tall tales.
 - 2026-12-02 (age 3): Dad's interview. Hardest right now: the stubborn streak, whining or yelling when he doesn't get his way, demanding instead of asking, mealtimes, and getting dressed. Ignoring the whining or being firm sometimes helps, but nothing reliable yet.

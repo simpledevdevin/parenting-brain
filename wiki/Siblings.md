@@ -16,7 +16,8 @@ How [[Big Kid]] (my daughter, 8) and [[Little Kid]] (my son, 3) get along: fight
 
 ## Notes over time
 
-_Dated notes go here, newest first._
+- 2026-12-04 (Little Kid 3, Big Kid 8), Mom's interview: The hardest stretch of the day is about 4 pm to bedtime, after [[Big Kid]] gets home. [[Little Kid]] wants to interact with her; if she answers with an eye roll or an annoyed voice, it snowballs into back-and-forth. He also does little things to upset her, or overreacts to what she does, to get a reaction.
+  - Agrees with Dad that fighting is a top challenge. Mom adds when it peaks (the after-school hours) and what seems to tip it (his bid to connect getting an annoyed answer).
 
 ## From sources
 
