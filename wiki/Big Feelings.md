@@ -4,7 +4,9 @@ Whining, meltdowns, frustration and stubbornness, and how we help the kids throu
 
 ## What experts say
 
-_No sources yet._
+- **Dr. Becky (Good Inside), "How to Raise a Confident Kid"** ([video](https://youtu.be/67-D1uostqs), saved in [[Resources]] 2026-12-04): confidence means trusting yourself even when you don't feel good, and feeling it's okay to be you in more kinds of situations. Three loving habits that quietly shrink it: changing the feeling (talking a kid out of being upset), changing the outcome (fixing it for them), and making the outside louder than the inside. Confidence grows from a track record of getting through hard things. One thing to try: when your kid is upset and you feel the urge to fix it, ask yourself "what am I trying to change right now?" _(Summary from the video's description and chapters, not a full transcript.)_
+- **Dr. Becky (Good Inside), holiday episode** ([video](https://youtu.be/_VAE4h34FKc), saved in [[Resources]] 2026-12-04): unregulated disappointment crowds out gratitude, for an 8-year-old and for adults. Practice "I didn't get what I wanted" moments the day before, and slow down gift opening so kids take turns. _(Summary from the video's description and chapters.)_
+  - Why the confidence video fits us: Dad's instinct to make big feelings stop (see "How we respond" below) is the "changing the feeling" habit, and Big Kid's perfectionism is where a track record of sticking with hard things could help.
 
 ## What we've seen at home
 
@@ -31,7 +33,7 @@ _No sources yet._
 ## Open questions
 
 - What helps Little Kid turn it around once he's dug in?
-- How to help Big Kid see hard things and mistakes as part of learning, not failing.
+- How to help Big Kid see hard things and mistakes as part of learning, not failing. (Dr. Becky's "track record" idea may help here; see above.)
 - What helps her with test stress? (Ask Mom, and maybe her teacher, in role terms only.)
 
 Related: [[Siblings]], [[Food and Mealtimes]], [[Parenting Style]], [[Discipline]]
