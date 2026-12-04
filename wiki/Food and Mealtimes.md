@@ -18,6 +18,7 @@ _No sources yet._
   - Mealtimes are the hardest routine with him.
   - Breakfast: can get upset about which bowl he has (matches Dad's spoon example). This morning he woke at 6, before it was light; told he could have a small snack but no cereal until morning, he melted down.
   - Dinner: very picky, often doesn't love what we're eating, and has a hard time sitting still.
+  - If he doesn't eat dinner: no bedtime snack until he eats a set amount from his plate. Same approach Dad described.
 
 ### Big Kid (8)
 

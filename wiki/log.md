@@ -65,5 +65,6 @@
 
 ## [2026-12-04] interview | Mom's interview (in progress)
 - Mom's perspective on [[Little Kid]]: good and hard afternoons, naps, and the 4 pm to bedtime stretch after [[Big Kid]] gets home.
-- Added dated notes tagged "Mom's interview" to [[Little Kid]], [[Siblings]], [[Daily Routines]], [[Sleep]] and [[Food and Mealtimes]], next to Dad's notes. Also covers how she handles fits over "no", sibling fights, and mealtimes.
+- Added dated notes tagged "Mom's interview" to [[Little Kid]], [[Siblings]], [[Daily Routines]], [[Sleep]] and [[Food and Mealtimes]], next to Dad's notes. Also covers how she handles fits over "no", sibling fights, mealtimes, and what she and Little Kid enjoy together (new page [[Activities and Ideas]]).
+- Mom answered after a really hard day and noted that may color her answers; flagged on [[Little Kid]].
 - Nothing identifying shared; nothing redacted.

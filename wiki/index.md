@@ -15,6 +15,7 @@ Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 - [[Parenting Style]]: Our values, hopes for the kids, approach to discipline and feelings, what we keep or change from how we were raised, and where Mom and Dad differ. Dad's interview done, Mom's to come.
 - [[Discipline]]: Warnings, consequences tied to the behavior, and getting the kids to listen.
 - [[Big Feelings]]: Whining, meltdowns, stubbornness and perfectionism, and what we've tried.
+- [[Activities and Ideas]]: Outings, things to do together, traditions and gift ideas.
 - [[Daily Routines]]: Our weekday rhythm, mornings, getting dressed and evenings.
 - [[Food and Mealtimes]]: Sitting for family dinner and picky moments.
 - [[Sleep]]: Bedtimes, naps, staying in the room, early wake-ups.
