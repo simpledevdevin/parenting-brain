@@ -26,7 +26,7 @@ Channels I like as a whole, worth checking for new videos.
 ## Books
 
 - **Parenting Beyond Belief**, edited by Dale McGowan: Essays on raising kind, curious, ethical kids without religion; a real help for Dad, who was raised very religious and is doing this for the first time. See [[Parenting Style]]. (2026-12-04)
-- **Permission to Feel**, by Marc Brackett: Emotions are information, not problems to fix; teaches kids (and parents) to recognize, name and manage feelings (the RULER approach). See [[Big Feelings]]. (2026-12-04)
+- **Permission to Feel**, by Marc Brackett: There are no bad feelings; they're just there. And you are separate from what you're feeling: an emotion is something you're experiencing, not who you are. I want my kids to understand that. See [[Big Feelings]]. (2026-12-04)
 
 ## Sleep
 

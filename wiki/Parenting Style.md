@@ -14,6 +14,10 @@ _Notes from Dad's interview on 2026-12-03 (evening). Mom's interview is still to
 - Compassionate and caring for others, especially people who are less fortunate.
 - A healthy perspective on life.
 
+### What I want them to understand about feelings
+
+- 2026-12-04, Dad: There are no bad feelings or emotions; they're just there. And you are separate from what you're feeling: an emotion is something you're experiencing, not who you are. From *Permission to Feel* (Marc Brackett). See [[Big Feelings]].
+
 ### Discipline and not listening
 
 - **In the moment:** I tell them to stop and name the rule or expectation they broke. I like to give a warning first ("Hey, you need to stop," "Hey, that's not okay") instead of jumping straight to a consequence.

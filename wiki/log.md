@@ -53,3 +53,7 @@
 - Added a Books section to [[Resources]] with *Parenting Beyond Belief* (Dale McGowan, ed.) and *Permission to Feel* (Marc Brackett).
 - Linked Parenting Beyond Belief from [[Parenting Style]] (raising the kids without religion, new for Dad after a very religious upbringing) and Permission to Feel from [[Big Feelings]].
 - Notes use general descriptions of the books; no source pages yet. Nothing redacted.
+
+## [2026-12-04] link | Dad's takeaway from Permission to Feel
+- Replaced the general description in [[Resources]] with Dad's own takeaway: no feelings are bad, and you are separate from what you feel.
+- Added it to [[Big Feelings]] (with an open question on teaching it at 3 versus 8) and as a value in [[Parenting Style]].
