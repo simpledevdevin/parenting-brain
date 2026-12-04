@@ -36,3 +36,9 @@
 - Added notes to [[Big Feelings]], [[Siblings]] and [[Food and Mealtimes]]. Filled in Parenting Style, Current Challenges and Goals in `user.md`. Updated `wiki/index.md`.
 - Pattern flagged: several warnings that don't land may be feeding the moments Dad snaps.
 - No identifying details shared, nothing redacted.
+
+## [2026-12-04] link | Two Good Inside videos and the channel
+- Saved Dad's links to [[Resources]]: "How to Raise a Confident Kid" (Big feelings) and the holiday episode on gifts, gratitude and taking turns (Other). Tracking params stripped.
+- Added a Favorite channels section to [[Resources]] with Good Inside (Dr. Becky), since Dad likes the channel as a whole.
+- Added short expert notes, from the video descriptions and chapters, to [[Big Feelings]], [[Parenting Style]] and [[Siblings]]. Not saved as full sources yet.
+- No kid details in the notes, nothing redacted.

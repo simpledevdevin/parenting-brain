@@ -17,3 +17,7 @@ How [[Big Kid]] (my daughter, 8) and [[Little Kid]] (my son, 3) get along: fight
 ## Notes over time
 
 _Dated notes go here, newest first._
+
+## From sources
+
+- Dr. Becky (Good Inside), holiday episode ([video](https://youtu.be/_VAE4h34FKc), 2026-12-04): for gift-time fairness fights ("why did they get more?"), slow present-opening down so kids take turns, and practice disappointment the day before. See [[Resources]].
