@@ -4,7 +4,7 @@ Alias for my daughter, my older kid. 8 as of 2026-11. She/her. See the privacy r
 
 Sibling: [[Little Kid]] · How they get along: [[Siblings]]
 
-_Notes from Dad's interview on 2026-12-03 are tagged "Dad's interview". Mom's perspective still to come._
+_Notes are tagged "Dad's interview" (2026-12-03) or "Mom's interview" (2026-12-04, in progress). Mom answered right after a really hard afternoon with Big Kid and was feeling tired and defeated; she noted that may color her answers._
 
 ## Right now
 
@@ -36,6 +36,11 @@ _Notes from Dad's interview on 2026-12-03 are tagged "Dad's interview". Mom's pe
 _None yet. Each strategy page links back here._
 
 ## Notes over time
+
+- 2026-12-04 (age 8), hard afternoon (Mom): Started out fine. While [[Little Kid]] napped, she wanted to do a drawing tutorial with Mom, talking her through it step by step; when Mom didn't follow the steps perfectly, she stormed off upset. Then she asked to buy an Elf on the Shelf because her friends have one; Mom said she didn't want to discuss it right now, probably not, since we've already spent a lot on Christmas presents. That set her off more. From there it snowballed: every little thing upset her, she picked fights with her brother and yelled. Sent to her room to come out when calm; she came out calm, then lost her temper again. Back in time-out: screaming, insults, talking in pig Latin, crying that no one understands her. Mom stayed boring, brought a snack, and said she'd tell her when she could come out, but worried letting her out would set her off again. Dad was out. *Pattern:* a small disappointment early (the drawing, then a "no") seemed to lower her tolerance for the rest of the afternoon, similar to the 2026-12-03 dinner night. See [[Big Feelings]].
+- 2026-12-04 (age 8): Mom's interview. A good afternoon: she shares about her day, then does homework or a daily job (a habit we've fallen out of the past few months), then plays with her brother or with the neighbor kids out front.
+- 2026-12-04 (age 8): Mom's interview. A hard evening: tantrums and yelling; not taking no for an answer (asking why, giving reasons, seeking validation even though it's still no); fighting the routine (shower, brushing teeth); picking on her brother; snapping at us; dragging her feet and getting distracted, then upset when we try to get her back on track. Mom finds it hard to pinpoint what sets it off.
+- 2026-12-04 (age 8): Mom's interview. When she argues a "no": Mom used to reason with her. After reading up on it, she now holds her answer without explaining or debating, tells her "if you ask more about it or pry, I'm just not going to respond," and then doesn't respond. See [[Discipline]].
 
 - 2026-12-03 (age 8), hard night (Dad): She was told about a surprise ahead of time and got very impatient waiting. That tension spilled into a dinner meltdown over food she didn't like. *Pattern:* not knowing plus waiting seems to lower her frustration tolerance. *Next time:* reveal surprises right away, or give a clear "after dinner" plus something to do while she waits; keep it to one calm sentence at dinner; reconnect before bed. See [[Big Feelings]] and [[Food and Mealtimes]].
 - 2026-12-03 (age 8): Dad's interview. Goal: help her recognize and regulate pouting, whining and fighting with her brother, and get out of it sooner.

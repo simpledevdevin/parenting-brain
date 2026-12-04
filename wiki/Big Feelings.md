@@ -30,6 +30,8 @@ Whining, meltdowns, frustration and stubbornness, and how we help the kids throu
   - Goal: help her recognize when she's sliding into it, regulate, and get out of it sooner.
 - 2026-12-03 (age 8), Dad: **What we've learned:** anticipation and waiting can load up big feelings that come out somewhere else, like at dinner. Waiting on a surprise led to a dinner meltdown. See [[Big Kid]], 2026-12-03.
 
+- 2026-12-04 (age 8), Mom: Long afternoon meltdown that started with a drawing tutorial not done exactly her way, then a "probably not" on an Elf on the Shelf. Repeated blowups, time-out in her room, came out calm and lost it again. Details on [[Big Kid]]. Mom's open question: when to let her out of her room, since letting her out early has set her off again.
+
 ### How we respond
 
 - 2026-12-03, Dad's interview: Dad's first instinct is to make it stop, because it's uncomfortable for him. He's working on being less reactive, letting the kids work through it a bit, and not feeding pouting or yelling meltdowns with attention. Easier said than done. See [[Parenting Style]].

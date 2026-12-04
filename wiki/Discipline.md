@@ -29,4 +29,10 @@ _From the Hi, Fam! channel (Avital Schreiber Levy), saved in [[Resources]] 2026-
 - Which connected consequences work for an 8-year-old versus a 3-year-old?
 - How does Mom handle it? (Mom's interview.)
 
+## Mom's interview (2026-12-04)
+
+- Arguing a "no" ([[Big Kid]], 8): Mom used to reason with her. After her own reading, she now keeps to her answer, says she won't respond to more asking or prying, and then doesn't, so the pushing isn't rewarded. _Fits Dad's "say less, mean it, follow through" note from Hi, Fam!_
+- Fits over "no" ([[Little Kid]], 3): ignores it and carries on; he pouts or hides, then comes around.
+- Sibling fights she didn't see: each explains their side and they apologize to each other; if that doesn't work, separate rooms to reset. See [[Siblings]].
+
 Related: [[Parenting Style]], [[Big Feelings]], [[Siblings]], [[Food and Mealtimes]]
