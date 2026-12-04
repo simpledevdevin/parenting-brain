@@ -23,6 +23,11 @@ Channels I like as a whole, worth checking for new videos.
 - [Good Inside with Dr. Becky (YouTube)](https://www.youtube.com/@goodinside): Dr. Becky Kennedy, a clinical psychologist. Connection-first, practical scripts for hard moments. (2026-12-04)
 - [Hi, Fam! with Avital Schreiber Levy](https://hifam.com): Parenting educator (formerly The Parenting Junkie). Calm, clear authority and consistency without yelling or punishment. (2026-12-04)
 
+## Books
+
+- **Parenting Beyond Belief**, edited by Dale McGowan: Essays on raising kind, curious, ethical kids without religion; a real help for Dad, who was raised very religious and is doing this for the first time. See [[Parenting Style]]. (2026-12-04)
+- **Permission to Feel**, by Marc Brackett: Emotions are information, not problems to fix; teaches kids (and parents) to recognize, name and manage feelings (the RULER approach). See [[Big Feelings]]. (2026-12-04)
+
 ## Sleep
 
 _Nothing saved yet._

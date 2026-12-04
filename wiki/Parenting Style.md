@@ -36,6 +36,7 @@ _Notes from Dad's interview on 2026-12-03 (evening). Mom's interview is still to
   - No physical discipline. (My parents sometimes spanked.)
   - No guilt-tripping.
   - No religion as a motivator. Neither of us is religious, and we're not raising the kids religious or churchgoing.
+  - 2026-12-04, Dad: this is new territory, since he was raised very, very religious. The book *Parenting Beyond Belief* (Dale McGowan, ed.) has been a help. See Books in [[Resources]].
 
 ### What comes naturally to me
 
@@ -78,6 +79,7 @@ _From the interview, not from a source._
 
 - **Dr. Becky (Good Inside), "How to Raise a Confident Kid"** ([video](https://youtu.be/67-D1uostqs), 2026-12-04): when a kid is upset and you feel the urge to fix it, ask yourself "what am I trying to change right now?" Rushing to change their feeling or the outcome can quietly undercut their confidence. This speaks to Dad's "make it stop" instinct. More in [[Big Feelings]].
 - **Hi, Fam! (Avital Schreiber Levy)** ([video](https://youtu.be/P1Ig9OBLh0U), 2026-12-04): say less, mean it, follow through. A short calm warning with real follow-through may prevent the build-up that ends in snapping. More in [[Discipline]].
+- ***Parenting Beyond Belief*** (Dale McGowan, ed.): a collection of essays on raising ethical, curious kids without religion, covering values, morality, big questions and holidays. Dad finds it helpful. _(General description of the book; not yet saved as a full source.)_
 - Dad likes the Good Inside and Hi, Fam! channels as a whole; see Favorite channels in [[Resources]].
 - _Still wanted: books or articles on related consequences, follow-through, and staying calm, added to `raw-sources/`._
 

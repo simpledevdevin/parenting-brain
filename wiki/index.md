@@ -33,7 +33,7 @@ _None yet._
 
 ## Resources
 
-- [[Resources]]: Saved videos, articles and links by topic (sleep, behavior, feelings, milestones, siblings, other), each with a one-line takeaway, plus favorite channels (Good Inside, Hi, Fam!).
+- [[Resources]]: Saved videos, articles and links by topic (sleep, behavior, feelings, milestones, siblings, other), each with a one-line takeaway, plus favorite channels (Good Inside, Hi, Fam!) and books (Parenting Beyond Belief, Permission to Feel).
 
 ## Sources
 

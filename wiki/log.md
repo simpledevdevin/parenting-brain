@@ -48,3 +48,8 @@
 - Added expert notes, from the video descriptions and chapters, to [[Discipline]], [[Big Feelings]] and [[Parenting Style]].
 - Possible tension flagged in [[Big Feelings]]: Hi, Fam! warns empathy can reinforce meltdowns; Dr. Becky warns against rushing to change the feeling. Both say stay calm and don't rescue.
 - No kid details in the notes, nothing redacted.
+
+## [2026-12-04] link | Two favorite books
+- Added a Books section to [[Resources]] with *Parenting Beyond Belief* (Dale McGowan, ed.) and *Permission to Feel* (Marc Brackett).
+- Linked Parenting Beyond Belief from [[Parenting Style]] (raising the kids without religion, new for Dad after a very religious upbringing) and Permission to Feel from [[Big Feelings]].
+- Notes use general descriptions of the books; no source pages yet. Nothing redacted.
