@@ -19,6 +19,8 @@ _Notes are tagged "Dad's interview" (2026-12-03) or "Mom's interview" (2026-12-0
   - Pouting, whining, and arguing with her brother at his level.
   - Staying up too late reading. See [[Sleep]].
 - **What works:**
+  - Mom (2026-12-04): quiet time alone right after school to reset; without it, meltdowns are more likely.
+  - One-on-one time with Mom: hikes, reading together, shopping.
   - Piano: she calms herself by playing a pretty tune she made up.
   - Make-believe play with her brother, outside or in their room.
   - Connecting over shared books, movies, TV shows and jokes.
@@ -41,6 +43,9 @@ _None yet. Each strategy page links back here._
 - 2026-12-04 (age 8): Mom's interview. A good afternoon: she shares about her day, then does homework or a daily job (a habit we've fallen out of the past few months), then plays with her brother or with the neighbor kids out front.
 - 2026-12-04 (age 8): Mom's interview. A hard evening: tantrums and yelling; not taking no for an answer (asking why, giving reasons, seeking validation even though it's still no); fighting the routine (shower, brushing teeth); picking on her brother; snapping at us; dragging her feet and getting distracted, then upset when we try to get her back on track. Mom finds it hard to pinpoint what sets it off.
 - 2026-12-04 (age 8): Mom's interview. When she argues a "no": Mom used to reason with her. After reading up on it, she now holds her answer without explaining or debating, tells her "if you ask more about it or pry, I'm just not going to respond," and then doesn't respond. See [[Discipline]].
+- 2026-12-04 (age 8): Mom's interview. How it's going: pretty hard. She likes to argue, and Mom thinks we rewarded that in the past by always trying to talk it through. Mom doesn't always feel strong holding the line on not debating.
+- 2026-12-04 (age 8): Mom's interview. What Mom loves: she's a really fun person to be around, and Mom loves one-on-one time with her. Shared interests: reading, shopping, hiking. Weekend hikes, just the two of them, now that the weather has cooled; she talks Mom's ear off the whole way. Quiet moments reading together with coffee (Mom) and foamed milk (her). Very creative, like Mom, and very analytical, like Dad: a clear mix of both of us, and her own person. See [[Activities and Ideas]].
+- 2026-12-04 (age 8): Mom's interview. She melts down more when she doesn't get quiet time alone right after school to reset. (Today she went straight into a drawing tutorial with Mom instead.) Worth testing on purpose: protected alone time first thing after school. See [[Big Feelings]] and [[Daily Routines]].
 
 - 2026-12-03 (age 8), hard night (Dad): She was told about a surprise ahead of time and got very impatient waiting. That tension spilled into a dinner meltdown over food she didn't like. *Pattern:* not knowing plus waiting seems to lower her frustration tolerance. *Next time:* reveal surprises right away, or give a clear "after dinner" plus something to do while she waits; keep it to one calm sentence at dinner; reconnect before bed. See [[Big Feelings]] and [[Food and Mealtimes]].
 - 2026-12-03 (age 8): Dad's interview. Goal: help her recognize and regulate pouting, whining and fighting with her brother, and get out of it sooner.

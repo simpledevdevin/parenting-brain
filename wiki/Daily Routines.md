@@ -24,6 +24,8 @@ Weekday and weekend rhythms, mornings, getting dressed, transitions and evenings
 
 - 2026-12-04 (Little Kid, age 3), Mom's interview: Afternoons are usually fine after his nap; about 4 pm to bedtime, once [[Big Kid]] is home, is the tricky stretch. See [[Siblings]].
 
+- 2026-12-04 (Big Kid, age 8), Mom's interview: A good after-school stretch: she shares about her day, then homework or a daily job (a habit we've slipped on the past few months), then play with her brother or the neighbor kids out front. She does better with quiet time alone first thing after school.
+
 ## Not yet captured
 
 - Weekends.

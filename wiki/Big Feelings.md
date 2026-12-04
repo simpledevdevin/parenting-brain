@@ -31,6 +31,7 @@ Whining, meltdowns, frustration and stubbornness, and how we help the kids throu
 - 2026-12-03 (age 8), Dad: **What we've learned:** anticipation and waiting can load up big feelings that come out somewhere else, like at dinner. Waiting on a surprise led to a dinner meltdown. See [[Big Kid]], 2026-12-03.
 
 - 2026-12-04 (age 8), Mom: Long afternoon meltdown that started with a drawing tutorial not done exactly her way, then a "probably not" on an Elf on the Shelf. Repeated blowups, time-out in her room, came out calm and lost it again. Details on [[Big Kid]]. Mom's open question: when to let her out of her room, since letting her out early has set her off again.
+- 2026-12-04 (age 8), Mom's interview: Meltdowns are more likely when she doesn't get quiet time alone right after school to reset. A possible prevention step to test.
 
 ### How we respond
 
