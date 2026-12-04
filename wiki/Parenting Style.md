@@ -2,7 +2,7 @@
 
 How we parent: what we value, how we handle discipline and big feelings, what we're keeping or changing from how we were raised, and where Mom and Dad line up or differ.
 
-_Notes from Dad's interview on 2026-12-03 (evening). Mom's interview is still to come; her answers go in their own section so the two can sit side by side._
+_Dad's interview (2026-12-03) and Mom's interview (2026-12-04, in progress) sit side by side below._
 
 ## Dad's interview (2026-12-03)
 
@@ -60,16 +60,28 @@ _Notes from Dad's interview on 2026-12-03 (evening). Mom's interview is still to
 - We're mostly aligned.
 - I tend to be a little more lenient, patient and forgiving. Mom tends to be a bit stricter, which I think comes partly from her parents being more authoritative (strict).
 - Either of us can go too far one way. We agree we each carry tendencies from how we were raised and from our personalities.
-- _Mom's view on this goes in her section._
+- _Mom's view: see Mom's interview below._
 
 ### What I want to get better at (next few months)
 
 1. Helping the kids work through the fighting and not listening. See [[Siblings]] and [[Discipline]].
 2. Having quality, genuine time with each kid: real connection and some depth, not just silliness and teasing.
 
-## Mom's interview
+## Mom's interview (2026-12-04)
 
-_Still to come._
+_Mom answered at the end of a really hard day with the kids and noted that may color her answers. Wording below approved by Mom._
+
+### Mom and Dad
+
+> We come from different parenting backgrounds. My parents were authoritarian, and I often felt I didn't have a voice. Dad's parents, from what I've seen, met emotions in ways we don't want to repeat. We're both aware of this and trying not to carry the hard parts forward. I sometimes feel I'm pushing for firmer standards and expectations. I can be less patient with tricky behavior in the moment; Dad is more patient, but tends to hold it in and then snap or raise his voice.
+
+- **Where we agree:** Both of us see Mom as a bit firmer and Dad as more patient, and both of us name Dad's pattern of holding it in and then snapping. Both of us are trying not to repeat what was hard in how we were raised.
+
+### Discipline and not listening
+
+- Holding a "no" with [[Big Kid]]: after her own reading, Mom stopped reasoning and debating, and now keeps to her answer without responding to more asking. It's been hard, and she doesn't always feel strong holding the line. See [[Discipline]].
+- Fits over "no" with [[Little Kid]]: ignores it and carries on; he comes around.
+- Sibling fights she didn't see: each kid explains their side, apologies, then separate rooms to reset if needed. See [[Siblings]].
 
 ## Patterns worth noticing
 
