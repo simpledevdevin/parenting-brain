@@ -77,7 +77,8 @@ _From the interview, not from a source._
 ## What experts say
 
 - **Dr. Becky (Good Inside), "How to Raise a Confident Kid"** ([video](https://youtu.be/67-D1uostqs), 2026-12-04): when a kid is upset and you feel the urge to fix it, ask yourself "what am I trying to change right now?" Rushing to change their feeling or the outcome can quietly undercut their confidence. This speaks to Dad's "make it stop" instinct. More in [[Big Feelings]].
-- Dad likes the Good Inside channel as a whole; see Favorite channels in [[Resources]].
+- **Hi, Fam! (Avital Schreiber Levy)** ([video](https://youtu.be/P1Ig9OBLh0U), 2026-12-04): say less, mean it, follow through. A short calm warning with real follow-through may prevent the build-up that ends in snapping. More in [[Discipline]].
+- Dad likes the Good Inside and Hi, Fam! channels as a whole; see Favorite channels in [[Resources]].
 - _Still wanted: books or articles on related consequences, follow-through, and staying calm, added to `raw-sources/`._
 
 Related: [[Discipline]], [[Big Feelings]], [[Siblings]], [[Big Kid]], [[Little Kid]]

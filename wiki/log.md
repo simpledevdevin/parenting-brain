@@ -42,3 +42,9 @@
 - Added a Favorite channels section to [[Resources]] with Good Inside (Dr. Becky), since Dad likes the channel as a whole.
 - Added short expert notes, from the video descriptions and chapters, to [[Big Feelings]], [[Parenting Style]] and [[Siblings]]. Not saved as full sources yet.
 - No kid details in the notes, nothing redacted.
+
+## [2026-12-04] link | Three Hi, Fam! videos and the channel
+- Saved to [[Resources]] under Discipline and behavior: "Less Talking, More Listening", "This Common Parenting Mistake Makes Meltdowns Worse" and "Your Kid Lied? Watch This Before You React". Added Hi, Fam! (Avital Schreiber Levy) to Favorite channels.
+- Added expert notes, from the video descriptions and chapters, to [[Discipline]], [[Big Feelings]] and [[Parenting Style]].
+- Possible tension flagged in [[Big Feelings]]: Hi, Fam! warns empathy can reinforce meltdowns; Dr. Becky warns against rushing to change the feeling. Both say stay calm and don't rescue.
+- No kid details in the notes, nothing redacted.
