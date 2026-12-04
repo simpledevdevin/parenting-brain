@@ -37,6 +37,7 @@ _None yet. Each strategy page links back here._
 
 ## Notes over time
 
+- 2026-12-03 (age 8), hard night (Dad): She was told about a surprise ahead of time and got very impatient waiting. That tension spilled into a dinner meltdown over food she didn't like. *Pattern:* not knowing plus waiting seems to lower her frustration tolerance. *Next time:* reveal surprises right away, or give a clear "after dinner" plus something to do while she waits; keep it to one calm sentence at dinner; reconnect before bed. See [[Big Feelings]] and [[Food and Mealtimes]].
 - 2026-12-03 (age 8): Dad's interview. Goal: help her recognize and regulate pouting, whining and fighting with her brother, and get out of it sooner.
 - 2026-12-03 (age 8): Dad's interview. What Dad loves most: her confidence, her reading, her caring and protective side with her brother, and how fun she is to talk to. They now share books, movies, shows and jokes.
 - 2026-12-03 (age 8): Dad's interview. In bed at 8 pm and reads in bed; often stays up too late reading with a flashlight when nobody reminds her to stop.

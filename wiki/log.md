@@ -57,3 +57,8 @@
 ## [2026-12-04] link | Dad's takeaway from Permission to Feel
 - Replaced the general description in [[Resources]] with Dad's own takeaway: no feelings are bad, and you are separate from what you feel.
 - Added it to [[Big Feelings]] (with an open question on teaching it at 3 versus 8) and as a value in [[Parenting Style]].
+
+## [2026-12-04] capture | Big Kid's hard dinner night
+- Added a dated note (2026-12-03, Dad) to [[Big Kid]]: impatience waiting for a surprise spilled into a dinner meltdown, with what to try next time.
+- Added the pattern (anticipation and waiting can load up big feelings) to [[Big Feelings]], linked back to Big Kid.
+- No identifying details; nothing redacted.

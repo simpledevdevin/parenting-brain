@@ -28,6 +28,7 @@ Whining, meltdowns, frustration and stubbornness, and how we help the kids throu
   - What helps at the piano: playing a pretty tune she made up, which she says calms her. Less clear what helps with tests, since those happen at school.
   - Can pout, whine, and argue with [[Little Kid]] at his level.
   - Goal: help her recognize when she's sliding into it, regulate, and get out of it sooner.
+- 2026-12-03 (age 8), Dad: **What we've learned:** anticipation and waiting can load up big feelings that come out somewhere else, like at dinner. Waiting on a surprise led to a dinner meltdown. See [[Big Kid]], 2026-12-03.
 
 ### How we respond
 
