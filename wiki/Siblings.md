@@ -12,6 +12,7 @@ How [[Big Kid]] (my daughter, 8) and [[Little Kid]] (my son, 3) get along: fight
 
 - 2026-12-03, Dad's interview: [[Big Kid]] gets corrective and bossy when play isn't going her way, and feels a strong need to correct things [[Little Kid]] says, even after being told he's just 3 and it doesn't matter.
 - 2026-12-03, Dad's interview: She can argue and fight with him at his level. Goal: help her catch it and step out of it sooner. See [[Big Feelings]].
+- 2026-12-03, Dad's interview: Fighting at the dinner table now means leaving the table, as a consequence tied to the behavior. Helping them through the fighting is one of Dad's top goals. See [[Discipline]] and [[Parenting Style]].
 
 ## Notes over time
 

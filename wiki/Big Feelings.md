@@ -24,10 +24,14 @@ _No sources yet._
   - Can pout, whine, and argue with [[Little Kid]] at his level.
   - Goal: help her recognize when she's sliding into it, regulate, and get out of it sooner.
 
+### How we respond
+
+- 2026-12-03, Dad's interview: Dad's first instinct is to make it stop, because it's uncomfortable for him. He's working on being less reactive, letting the kids work through it a bit, and not feeding pouting or yelling meltdowns with attention. Easier said than done. See [[Parenting Style]].
+
 ## Open questions
 
 - What helps Little Kid turn it around once he's dug in?
 - How to help Big Kid see hard things and mistakes as part of learning, not failing.
 - What helps her with test stress? (Ask Mom, and maybe her teacher, in role terms only.)
 
-Related: [[Siblings]], [[Food and Mealtimes]]
+Related: [[Siblings]], [[Food and Mealtimes]], [[Parenting Style]], [[Discipline]]

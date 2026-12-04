@@ -1,6 +1,6 @@
 # Wiki Index
 
-Every page in the wiki, grouped by category. Last updated 2026-12-03.
+Every page in the wiki, grouped by category. Last updated 2026-12-04.
 
 Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 
@@ -12,6 +12,8 @@ Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 
 ## Topics
 
+- [[Parenting Style]]: Our values, hopes for the kids, approach to discipline and feelings, what we keep or change from how we were raised, and where Mom and Dad differ. Dad's interview done, Mom's to come.
+- [[Discipline]]: Warnings, consequences tied to the behavior, and getting the kids to listen.
 - [[Big Feelings]]: Whining, meltdowns, stubbornness and perfectionism, and what we've tried.
 - [[Daily Routines]]: Our weekday rhythm, mornings, getting dressed and evenings.
 - [[Food and Mealtimes]]: Sitting for family dinner and picky moments.

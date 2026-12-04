@@ -7,7 +7,14 @@
 
 ## My Parenting Style and Values
 
-- _Fill in: what matters most to you as a parent, approaches you lean toward, things you want to do differently from how you were raised._
+Full notes in [[Parenting Style]]. Dad's interview (2026-12-03); Mom's still to come.
+
+- **Hopes for the kids as adults (Dad):** love themselves and have people who love them; resilient enough to handle hard things and take care of themselves; happy and funny without taking themselves too seriously, yet driven about what matters to them; compassionate, especially toward people with less; a healthy perspective on life.
+- **Approach (Dad):** warning first, then a consequence. Moving toward consequences connected to the behavior, not ones meant to shame. Trying to stay calm and not feed pouting or yelling meltdowns.
+- **Keeping from how we were raised (Dad):** apologizing and making it right.
+- **Doing differently (Dad):** no spanking, no guilt-tripping, no religion as a motivator. We're not religious and aren't raising the kids religious.
+- **Strengths (Dad):** playful, funny, wants time with the kids, teaches [[Big Kid]] piano, shares math and science.
+- **Mom and Dad (Dad's view):** mostly aligned. Dad leans more lenient, Mom a bit stricter. Each of us carries tendencies from how we were raised.
 
 ## Our Family Rhythm
 
@@ -18,11 +25,16 @@
 
 ## Current Challenges
 
-- _Fill in: what's hardest right now, for each kid and for you._
+- **Kids:** fighting between them and not listening. Warnings often don't land. See [[Discipline]] and [[Siblings]]. Each kid's page has their own list.
+- **Dad (2026-12-03):** patient up to a point, then snaps and gets irritable, sometimes raising his voice. Can lean on silliness instead of real, genuine moments.
+- _Mom: to fill in._
 
 ## Goals
 
-- _Fill in: what you want to get better at, or help each kid with, in the next few months._
+- **Dad (2026-12-03, next few months):**
+  1. Help the kids work through the fighting and not listening.
+  2. Have quality, genuine time with each kid: real connection with some depth, not only silliness and teasing.
+- _Mom: to fill in._
 
 ## Lines I Won't Cross
 

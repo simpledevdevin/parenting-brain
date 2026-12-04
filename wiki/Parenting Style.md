@@ -1,0 +1,81 @@
+# Parenting Style
+
+How we parent: what we value, how we handle discipline and big feelings, what we're keeping or changing from how we were raised, and where Mom and Dad line up or differ.
+
+_Notes from Dad's interview on 2026-12-03 (evening). Mom's interview is still to come; her answers go in their own section so the two can sit side by side._
+
+## Dad's interview (2026-12-03)
+
+### What I hope they'll be as adults
+
+- Love themselves, and have people who love them.
+- Resilient: able to handle hard things, get through them, and take care of themselves.
+- Happy, with a good sense of humor. Not taking themselves too seriously or getting overly anxious, but still driven and focused on what matters to them.
+- Compassionate and caring for others, especially people who are less fortunate.
+- A healthy perspective on life.
+
+### Discipline and not listening
+
+- **In the moment:** I tell them to stop and name the rule or expectation they broke. I like to give a warning first ("Hey, you need to stop," "Hey, that's not okay") instead of jumping straight to a consequence.
+- **What's hard lately:** The kids have learned that some warnings are empty threats, so they don't take them seriously. It often takes several warnings before a consequence actually happens.
+- **Shifting how I do consequences:** We used to take away something they liked or use timeout. I've read and heard that consequences work better when they connect to the behavior, instead of punishments meant to cause discomfort or shame, so I've been trying that. Examples:
+  - Fighting with your brother at the dinner table means leaving the table, because that's not how we act at dinner.
+  - Not finishing dinner means no other snack until dinner is eaten.
+- More in [[Discipline]].
+
+### Big feelings
+
+- **First instinct:** Make it stop. Whether they're sad, hurt or mad, it's uncomfortable for me.
+- **What I'm trying:** Being less reactive and letting them work through it a bit on their own. For a pouting meltdown or yelling, not feeding it: staying cool and not giving it much attention, since I think they're often looking for a reaction. Easier said than done.
+- More in [[Big Feelings]].
+
+### From how I was raised
+
+- **Keeping:** We were encouraged to apologize when we did something wrong and to make it right with the person we hurt.
+- **Doing differently:**
+  - No physical discipline. (My parents sometimes spanked.)
+  - No guilt-tripping.
+  - No religion as a motivator. Neither of us is religious, and we're not raising the kids religious or churchgoing.
+
+### What comes naturally to me
+
+- Playing with the kids, and genuinely wanting to spend time with them.
+- Being funny and silly. I think they like that.
+- Helping them build skills, like teaching [[Big Kid]] piano.
+- Sharing things that excite me and them: math, science and other interesting ideas.
+
+### Where I struggle
+
+- **Temper:** I can be patient, but I reach a point where I snap and get irritable. Now and then I've raised my voice or lost my temper.
+- **Getting them to listen:** The warnings that don't get heeded (above).
+- **Too much silly, not enough real:** I can lean on goofiness, teasing and cheesy jokes instead of real moments. My own dad was like this, and it can be hard to have a genuine conversation with him. I see that in myself sometimes. Silly is great, but it can be a little lazy, because it takes less thought and effort than real attention.
+
+### Mom and Dad
+
+- We're mostly aligned.
+- I tend to be a little more lenient, patient and forgiving. Mom tends to be a bit stricter, which I think comes partly from her parents being more authoritative (strict).
+- Either of us can go too far one way. We agree we each carry tendencies from how we were raised and from our personalities.
+- _Mom's view on this goes in her section._
+
+### What I want to get better at (next few months)
+
+1. Helping the kids work through the fighting and not listening. See [[Siblings]] and [[Discipline]].
+2. Having quality, genuine time with each kid: real connection and some depth, not just silliness and teasing.
+
+## Mom's interview
+
+_Still to come._
+
+## Patterns worth noticing
+
+_From the interview, not from a source._
+
+- The empty-warnings loop and the snapping are probably connected: several warnings that don't land build frustration until it boils over. Following through earlier and calmly could help both. Worth testing.
+- Dad's goal of deeper connection lines up with what [[Big Kid]] already enjoys: connecting over shared books, shows and jokes, and piano time together. Those could be easy places to add a bit of depth.
+- Wanting kids who love themselves and handle hard things fits the move away from shame-based consequences.
+
+## What experts say
+
+_No sources yet. Add books or articles on related consequences, follow-through, and staying calm to `raw-sources/`._
+
+Related: [[Discipline]], [[Big Feelings]], [[Siblings]], [[Big Kid]], [[Little Kid]]

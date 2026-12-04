@@ -29,3 +29,10 @@
 - Interviewed Dad (2026-12-03, evening) about [[Big Kid]]: frustration and perfectionism, what calms her, how she is with her brother, weekly schedule, sleep, what's going well and goals.
 - Rewrote [[Big Kid]]. Added her notes to [[Siblings]], [[Big Feelings]], [[Sleep]] and [[Daily Routines]]. Updated `wiki/index.md` summaries.
 - Mom's interview still to come. No identifying details shared, nothing redacted.
+
+## [2026-12-04] build | Dad's parenting style interview
+- Interviewed Dad (2026-12-03, evening) about his own parenting: hopes for the kids as adults, discipline and not listening, big feelings, what he keeps or changes from how he was raised, strengths, struggles, where he and Mom agree or differ, and goals.
+- Created [[Parenting Style]] (with a section waiting for Mom's interview) and [[Discipline]].
+- Added notes to [[Big Feelings]], [[Siblings]] and [[Food and Mealtimes]]. Filled in Parenting Style, Current Challenges and Goals in `user.md`. Updated `wiki/index.md`.
+- Pattern flagged: several warnings that don't land may be feeding the moments Dad snaps.
+- No identifying details shared, nothing redacted.

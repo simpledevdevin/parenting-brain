@@ -18,9 +18,13 @@ _No sources yet._
 
 _Not yet captured._
 
+### Both kids
+
+- 2026-12-03 (Big Kid 8, Little Kid 3), Dad's interview: Trying consequences tied to the behavior at dinner. Not finishing dinner means no other snack until dinner is eaten. Fighting at the table means leaving the table. See [[Discipline]].
+
 ## Open questions
 
 - How to get a 3-year-old to sit for family dinner without a battle.
 - Whether to offer a choice (like which spoon) up front to head off the fight.
 
-Related: [[Big Feelings]], [[Daily Routines]]
+Related: [[Big Feelings]], [[Daily Routines]], [[Discipline]]
