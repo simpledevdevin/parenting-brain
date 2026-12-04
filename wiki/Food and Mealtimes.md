@@ -14,6 +14,11 @@ _No sources yet._
   - Hard to get him to sit down and eat, especially at family dinner.
   - Particular about small things, like getting the spoon he wants at snack or lunch.
 
+- 2026-12-04 (age 3), Mom's interview:
+  - Mealtimes are the hardest routine with him.
+  - Breakfast: can get upset about which bowl he has (matches Dad's spoon example). This morning he woke at 6, before it was light; told he could have a small snack but no cereal until morning, he melted down.
+  - Dinner: very picky, often doesn't love what we're eating, and has a hard time sitting still.
+
 ### Big Kid (8)
 
 _Not yet captured._
@@ -21,6 +26,8 @@ _Not yet captured._
 ### Both kids
 
 - 2026-12-03 (Big Kid 8, Little Kid 3), Dad's interview: Trying consequences tied to the behavior at dinner. Not finishing dinner means no other snack until dinner is eaten. Fighting at the table means leaving the table. See [[Discipline]].
+
+- 2026-12-04, Mom's interview: Breakfast fights over the cereal box being exactly in the middle. At dinner, the one meal all four of us eat together, the kids fight or interrupt each other. See [[Siblings]].
 
 ## Open questions
 

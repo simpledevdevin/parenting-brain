@@ -19,7 +19,7 @@ _From Dad's interview (2026-12-02) and Mom's interview (2026-12-04, in progress)
   - Getting dressed in the morning. See [[Daily Routines]].
   - Coming out of his room after bedtime some nights, and waking a bit early. See [[Sleep]].
 - **Working on:** Asking politely instead of demanding, and handling "no" without crying or yelling.
-- **What works:** Nothing reliable yet. Tried so far: ignoring the whining, being firm.
+- **What works:** Dad (2026-12-02): nothing reliable yet; tried ignoring the whining and being firm. Mom (2026-12-04): ignoring a fit over "no" and carrying on; he pouts or hides, then comes around.
 
 Dad's take (2026-12): typical 3-year-old things, and he's a good kid overall.
 
@@ -36,6 +36,8 @@ _None yet. Each strategy page links back here._
 - 2026-12-04 (age 3): Mom's interview. A good afternoon: he naps or has quiet time, then plays with Mom or on his own, isn't easily irritated, and can focus on a task.
 - 2026-12-04 (age 3): Mom's interview. A hard afternoon: tantrums, refusing to nap, very needy, lots of whining. Once [[Big Kid]] gets home: fighting, doing little things to upset her, or overreacting to what she does to get a reaction.
 - 2026-12-04 (age 3): Mom's interview. He's fine when he wakes from his nap; the tricky stretch is about 4 pm to bedtime, and Mom thinks the biggest part is his sister getting home. He wants to interact with her, but if she meets him with an eye roll or an annoyed voice, it snowballs and they go back and forth. See [[Siblings]].
+- 2026-12-04 (age 3): Mom's interview. When he throws a fit over a "no", Mom ignores it and carries on. He pouts in a corner or hides for a while, then comes out and comes around on his own. _Agrees with Dad on ignoring; Mom sees it work fairly reliably._
+- 2026-12-04 (age 3): Mom's interview. Mealtimes are the hardest routine, then the time after his sister gets home. Breakfast: upset about which bowl he gets; fights with his sister over the cereal box sitting exactly between them. This morning he woke at 6 before it was light; told it wasn't morning yet and he could have a small snack but not a bowl of cereal, he melted down. Dinner: very picky, often doesn't love what we're eating, hard time sitting still. With both kids at the table it's fighting or interrupting each other. See [[Food and Mealtimes]].
 
 - 2026-12-02 (age 3): Dad's interview. On a good day he's really sweet and affectionate, plays on his own, sings to himself and talks a lot. What Dad loves most: his affection, dancing and singing, how smart he is and how much he likes to learn, his silliness, reading together, wrestling, and his tall tales.
 - 2026-12-02 (age 3): Dad's interview. Hardest right now: the stubborn streak, whining or yelling when he doesn't get his way, demanding instead of asking, mealtimes, and getting dressed. Ignoring the whining or being firm sometimes helps, but nothing reliable yet.

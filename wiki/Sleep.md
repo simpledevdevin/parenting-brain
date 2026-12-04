@@ -18,6 +18,7 @@ _No sources yet. Add one to `raw-sources/` to fill this in._
   - Goal: get him to sleep in a little later.
 
 - 2026-12-04 (age 3), Mom's interview: He's fine when he wakes from a nap. The hard part of the afternoon comes later, after his sister gets home, so the nap doesn't seem to be the cause. Some days he refuses the nap.
+- 2026-12-04 (age 3), Mom's interview: Woke at 6 am, before it was light, and melted down when told it wasn't morning yet (small snack, no cereal). Ties into the early-waking goal above.
 
 ### Big Kid (8)
 
