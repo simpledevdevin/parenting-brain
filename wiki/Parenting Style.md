@@ -2,7 +2,7 @@
 
 How we parent: what we value, how we handle discipline and big feelings, what we're keeping or changing from how we were raised, and where Mom and Dad line up or differ.
 
-_Dad's interview (2026-12-03) and Mom's interview (2026-12-04, in progress) sit side by side below._
+_Dad's interview (2026-12-03) and Mom's interview (2026-12-04) sit side by side below._
 
 ## Dad's interview (2026-12-03)
 
@@ -96,6 +96,21 @@ _Mom answered at the end of a really hard day with the kids and noted that may c
 
 - **Where we agree:** Both of us see Mom as a bit firmer and Dad as more patient, and both of us name Dad's pattern of holding it in and then snapping. Both of us are trying not to repeat what was hard in how we were raised.
 
+### What comes naturally to me
+
+- Listening: I like hearing the kids tell me about their day, their ideas and their feelings. (It can tip into placating.)
+- Strengths heard during the interview: staying calm and "boring" through a long meltdown; spotting patterns in each kid; a fair routine for sibling fights; reading up and changing approach when something isn't working; making one-on-one time with each kid; being honest about my own patterns.
+
+### Where I struggle
+
+- **Being present:** I work from home part-time, and it's hard to separate from work mode when I'm with the kids (answering emails, messages, working).
+- **Overstimulation:** messes, clutter and loud sounds overwhelm me, and I lose patience faster when my surroundings feel cluttered.
+- I find it easier to be present on outings than at home. See [[Activities and Ideas]].
+
+### What I want to get better at (next few months)
+
+1. How I respond to meltdowns and bad behavior. See [[Big Feelings]] and [[Discipline]].
+
 ### Discipline and not listening
 
 - Holding a "no" with [[Big Kid]]: after her own reading, Mom stopped reasoning and debating, and now keeps to her answer without responding to more asking. It's been hard, and she doesn't always feel strong holding the line. See [[Discipline]].
@@ -109,6 +124,10 @@ _From the interview, not from a source._
 - The empty-warnings loop and the snapping are probably connected: several warnings that don't land build frustration until it boils over. Following through earlier and calmly could help both. Worth testing.
 - Dad's goal of deeper connection lines up with what [[Big Kid]] already enjoys: connecting over shared books, shows and jokes, and piano time together. Those could be easy places to add a bit of depth.
 - Wanting kids who love themselves and handle hard things fits the move away from shame-based consequences.
+
+- Both parents want to get better at handling hard moments: Dad at not snapping after warnings pile up, Mom at how she responds to meltdowns. Mom's sense that she's pushing for firmer standards and Dad's goal of real follow-through point the same way: fewer, calmer, consistent responses.
+- Both parents name quiet, one-on-one time as where things go best (Dad: piano and shared books; Mom: hikes, reading, outings). Mom also finds it easier to be present away from home, and clutter and noise wear on her patience, so calmer settings may help both her and the kids.
+- Both kids have their hardest stretch after school, when they're together. [[Big Kid]] does better with alone time first; [[Little Kid]] wants her attention right away. Staggering that hour could help both.
 
 ## What experts say
 

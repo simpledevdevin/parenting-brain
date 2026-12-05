@@ -4,7 +4,7 @@ Alias for my son, my younger kid. 3 as of 2026-11. He/him. See the privacy rules
 
 Sibling: [[Big Kid]] · How they get along: [[Siblings]]
 
-_From Dad's interview (2026-12-02) and Mom's interview (2026-12-04, in progress). Each note says whose view it is. Mom answered at the end of a really hard day with the kids and was feeling tired and defeated; she noted that may color her answers._
+_From Dad's interview (2026-12-02) and Mom's interview (2026-12-04). Each note says whose view it is. Mom answered at the end of a really hard day with the kids and was feeling tired and defeated; she noted that may color her answers._
 
 ## Right now
 
