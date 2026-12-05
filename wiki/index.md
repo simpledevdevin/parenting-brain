@@ -12,7 +12,7 @@ Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 
 ## Topics
 
-- [[Parenting Style]]: Our values, hopes for the kids, approach to discipline and feelings, what we keep or change from how we were raised, and where Mom and Dad differ. Dad's interview done, Mom's to come.
+- [[Parenting Style]]: Our values, hopes for the kids, approach to discipline and feelings, what we keep or change from how we were raised, and where Mom and Dad differ. Dad's and Mom's interviews side by side.
 - [[Discipline]]: Warnings, consequences tied to the behavior, and getting the kids to listen.
 - [[Big Feelings]]: Whining, meltdowns, stubbornness and perfectionism, and what we've tried.
 - [[Daily Routines]]: Our weekday rhythm, mornings, getting dressed and evenings.

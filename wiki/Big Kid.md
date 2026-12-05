@@ -4,7 +4,7 @@ Alias for my daughter, my older kid. 8 as of 2026-11. She/her. See the privacy r
 
 Sibling: [[Little Kid]] · How they get along: [[Siblings]]
 
-_Notes are tagged "Dad's interview" (2026-12-03) or "Mom's interview" (2026-12-04, in progress). Mom answered right after a really hard afternoon with Big Kid and was feeling tired and defeated; she noted that may color her answers._
+_Notes are tagged "Dad's interview" (2026-12-03) or "Mom's interview" (2026-12-04). Mom answered right after a really hard afternoon with Big Kid and was feeling tired and defeated; she noted that may color her answers._
 
 ## Right now
 

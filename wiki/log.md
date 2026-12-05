@@ -63,9 +63,11 @@
 - Added the pattern (anticipation and waiting can load up big feelings) to [[Big Feelings]], linked back to Big Kid.
 - No identifying details; nothing redacted.
 
-## [2026-12-04] interview | Mom's interview (in progress)
+## [2026-12-04] interview | Mom's interview (both kids and her parenting style)
 - Mom's perspective on [[Little Kid]]: good and hard afternoons, naps, and the 4 pm to bedtime stretch after [[Big Kid]] gets home.
 - Added dated notes tagged "Mom's interview" to [[Little Kid]], [[Siblings]], [[Daily Routines]], [[Sleep]] and [[Food and Mealtimes]], next to Dad's notes. Also covers how she handles fits over "no", sibling fights, mealtimes, and what she and Little Kid enjoy together (new page [[Activities and Ideas]]).
 - Started Mom's view of [[Big Kid]]: good and hard evenings, holding a "no", and the 2026-12-04 afternoon meltdown, on [[Big Kid]], [[Big Feelings]] and [[Discipline]].
+- Filled Mom's section of [[Parenting Style]]: hopes for the kids, what she keeps and changes from how she was raised (wording approved by Mom), Mom and Dad (wording approved), strengths, struggles, and her goal. Added patterns comparing both parents' views. Updated `user.md`.
+- Kept out on purpose: Mom's health, work, city and family-of-origin details beyond what she approved.
 - Mom answered after a really hard day and noted that may color her answers; flagged on [[Little Kid]].
 - Nothing identifying shared; nothing redacted.

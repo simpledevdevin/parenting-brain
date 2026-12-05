@@ -23,6 +23,8 @@ _From Dad's interview (2026-12-02) and Mom's interview (2026-12-04). Each note s
 
 Dad's take (2026-12): typical 3-year-old things, and he's a good kid overall.
 
+Mom's take (2026-12-04): fine after his nap; the hard stretch is 4 pm to bedtime, mostly around his sister. Mealtimes are the hardest routine. They're happiest together on outings.
+
 ## Sleep at a glance
 
 Bed around 7:30 to 8 pm, up around 7 am. Stays in his room 70 to 80% of nights. Details in [[Sleep]].
