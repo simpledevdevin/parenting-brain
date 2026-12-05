@@ -71,6 +71,25 @@ _Dad's interview (2026-12-03) and Mom's interview (2026-12-04, in progress) sit 
 
 _Mom answered at the end of a really hard day with the kids and noted that may color her answers. Wording below approved by Mom._
 
+### What I hope they'll be as adults
+
+- Resilient: meeting disappointment and failure with bravery, not letting it dim them, and letting it make them want to work harder for what they want.
+- Strong in who they are: not giving in to peer pressure, standing up for what they think and believe, while staying open-minded to other people and their beliefs.
+- Hard-working, and also giving themselves grace instead of pushing too hard.
+- Good connections with people: getting along with others, friends from all kinds of backgrounds, confident with people.
+- A strong sense of self-worth: knowing they belong and don't have to prove anything. Confidence and high hopes for their futures, believing they can do anything because Mom believes they can.
+- Mom admired the high expectations in the film *King Richard* (2021), about the Williams sisters' dad: kids who could make hard decisions and stand firm in the grown-up world as teens.
+- Mom sees both kids as very capable and intelligent, with bright futures.
+- **Overlap with Dad:** resilience, self-worth and loving themselves, and caring about others. Mom adds high expectations, standing up to peer pressure, and open-mindedness.
+
+### From how I was raised
+
+> **Keeping:** Responsibility: everyone does their daily jobs and contributes to the family, without constant reminders. And being a peacemaker, with patience for each other, which brings harmony to a home (without taking it so far that it becomes avoiding conflict or people-pleasing).
+>
+> **Doing differently:** My parents were rigid, with quick punishments and no room for discussion, and I often didn't feel I had a voice. I want the kids to have one. They were very religious; I want the kids to explore different ideas and beliefs with an open mind, then feel confident making their own choices. I don't want them to see things in black and white. I want them to ask questions, respect us and sometimes defer to us, and also challenge our perspective. And I want to own my mistakes and apologize when I'm wrong, not put it all on the kids.
+
+- **Overlap with Dad:** both moving away from religion as a guide, and both value apologizing and making it right. Mom's daily-jobs value connects to [[Big Kid]]'s daily job habit, which has slipped lately.
+
 ### Mom and Dad
 
 > We come from different parenting backgrounds. My parents were authoritarian, and I often felt I didn't have a voice. Dad's parents, from what I've seen, met emotions in ways we don't want to repeat. We're both aware of this and trying not to carry the hard parts forward. I sometimes feel I'm pushing for firmer standards and expectations. I can be less patient with tricky behavior in the moment; Dad is more patient, but tends to hold it in and then snap or raise his voice.
