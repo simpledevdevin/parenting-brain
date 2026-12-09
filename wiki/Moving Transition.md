@@ -105,6 +105,7 @@ _Ideas from the sources above, fitted to our kids. Not tried yet._
 ## Notes over time
 
 - 2026-12-08 (Big Kid 8, Little Kid 3), Dad: Shared the plan to move to a new state, likely in 2027, with timing depending on a job change. Wants to be aware of how it will affect both kids, especially Big Kid, and help them with friends, school, the house and the neighborhood.
+- 2026-12-08 (Big Kid 8), Dad: Big Kid already knows we're moving at some point; we like to be transparent with her. She seems on board, though leaving her good friends here will probably be hard. She doesn't seem to think about it much day to day and is living in the present.
 
 ## Sources
 
