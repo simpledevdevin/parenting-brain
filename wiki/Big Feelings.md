@@ -32,7 +32,7 @@ Whining, meltdowns, frustration and stubbornness, and how we help the kids throu
 
 - 2026-12-04 (age 8), Mom: Long afternoon meltdown that started with a drawing tutorial not done exactly her way, then a "probably not" on an Elf on the Shelf. Repeated blowups, time-out in her room, came out calm and lost it again. Details on [[Big Kid]]. Mom's open question: when to let her out of her room, since letting her out early has set her off again.
 - 2026-12-04 (age 8), Mom's interview: Meltdowns are more likely when she doesn't get quiet time alone right after school to reset. A possible prevention step to test.
-- 2026-12-08 (age 8), Dad: Worry at bedtime about not remembering which Wednesday breakout class she starts with. She wanted us to check apps for the answer, and when we said it isn't online, she struggled to calm down. *Pattern:* uncertainty about what's next (a surprise, tomorrow's schedule) seems to load up big feelings for her. Details on [[Big Kid]]. See also [[Sleep]].
+- 2026-12-08 (age 8), Dad: Worry at bedtime about not remembering which Wednesday breakout class she starts with. She wanted us to check apps for the answer, and when we said it isn't online, she struggled to calm down. Same night, stressed that she can't hand out her Christmas party invitations tomorrow because we want to plan the guest list first. *Pattern:* uncertainty or waiting for things to be settled (a surprise, tomorrow's schedule, the party invitations) seems to load up big feelings for her. Details on [[Big Kid]]. See also [[Sleep]].
 
 ### How we respond
 

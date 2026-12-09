@@ -18,7 +18,7 @@ Things to do together, outings, traditions and gift ideas for [[Big Kid]] and [[
 
 ## Traditions
 
-_Nothing yet._
+- 2026-12-08, Dad: [[Big Kid]] (8) wants to host a Christmas party for her friends at our house and is very excited. We're planning it first and choosing the guest list together, on purpose: not leaving anyone out, but not inviting everyone. Date not set yet. See [[Big Kid]].
 
 ## Gift ideas
 

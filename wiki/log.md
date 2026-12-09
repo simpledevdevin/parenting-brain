@@ -81,4 +81,5 @@
 ## [2026-12-09] capture | Big Kid's bedtime school worry
 - Added a dated note (2026-12-08, Dad) to [[Big Kid]]: stressed at bedtime about which Wednesday breakout class she starts with, wanted us to check apps, and had a hard time calming down when we said the info isn't online. Linked the pattern to the 2026-12-03 dinner night (not knowing what's coming).
 - Added notes to [[Big Feelings]], [[Sleep]] and [[Daily Routines]], plus open questions and the "tomorrow plan" idea.
-- No identifying details; school and class names left out; nothing redacted.
+- Added the same evening's stress about not handing out her Christmas party invitations yet, and recorded the planned party on [[Big Kid]] and [[Activities and Ideas]].
+- No identifying details; school and class names and friends' names left out; nothing redacted.
