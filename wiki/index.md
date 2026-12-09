@@ -19,6 +19,7 @@ Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 - [[Food and Mealtimes]]: Sitting for family dinner and picky moments.
 - [[Sleep]]: Bedtimes, naps, staying in the room, early wake-ups.
 - [[Service and Charity]]: Dad's goal of volunteering and service projects with the kids, with age-appropriate ideas for each.
+- [[Moving Transition]]: Our planned move to a new state (likely 2027): what to watch for in each kid, what experts say, and steps for before, during and after.
 
 ## Strategies
 

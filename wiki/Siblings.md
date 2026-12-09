@@ -24,3 +24,7 @@ How [[Big Kid]] (my daughter, 8) and [[Little Kid]] (my son, 3) get along: fight
 ## From sources
 
 - Dr. Becky (Good Inside), holiday episode ([video](https://youtu.be/_VAE4h34FKc), 2026-12-04): for gift-time fairness fights ("why did they get more?"), slow present-opening down so kids take turns, and practice disappointment the day before. See [[Resources]].
+
+## Big changes ahead
+
+- 2026-12-08: A planned family move to a new state, likely in 2027. Each other is the one friend who comes along, so it could bring them closer, or add to the fighting while everyone is stressed. See [[Moving Transition]].

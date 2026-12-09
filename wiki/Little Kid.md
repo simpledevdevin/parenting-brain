@@ -18,6 +18,7 @@ _From Dad's interview (2026-12-02) and Mom's interview (2026-12-04). Each note s
   - Sitting down to eat, especially family dinner. Particular about small things, like which spoon he gets. See [[Food and Mealtimes]].
   - Getting dressed in the morning. See [[Daily Routines]].
   - Coming out of his room after bedtime some nights, and waking a bit early. See [[Sleep]].
+- **Bigger change ahead:** A planned family move to a new state, likely in 2027. At 3 he'll feel it mostly through changes to his routine, room, preschool and people. See [[Moving Transition]].
 - **Working on:** Asking politely instead of demanding, and handling "no" without crying or yelling.
 - **What works:** Dad (2026-12-02): nothing reliable yet; tried ignoring the whining and being firm. Mom (2026-12-04): ignoring a fit over "no" and carrying on; he pouts or hides, then comes around.
 
@@ -35,6 +36,7 @@ _None yet. Each strategy page links back here._
 
 ## Notes over time
 
+- 2026-12-08 (age 3): Dad shared our plan to move to a new state, likely in 2027. Watch for some regression (sleep, clinginess, eating) around the move; steady routines help most at his age. See [[Moving Transition]].
 - 2026-12-08 (age 3): Dad wants him to join the family's service and volunteering once he's a bit older; small tag-along jobs for now. See [[Service and Charity]].
 - 2026-12-04 (age 3): Mom's interview. A good afternoon: he naps or has quiet time, then plays with Mom or on his own, isn't easily irritated, and can focus on a task.
 - 2026-12-04 (age 3): Mom's interview. A hard afternoon: tantrums, refusing to nap, very needy, lots of whining. Once [[Big Kid]] gets home: fighting, doing little things to upset her, or overreacting to what she does to get a reaction.

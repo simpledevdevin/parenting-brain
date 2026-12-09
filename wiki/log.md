@@ -83,3 +83,9 @@
 - Added notes to [[Big Feelings]], [[Sleep]] and [[Daily Routines]], plus open questions and the "tomorrow plan" idea.
 - Added the same evening's stress about not handing out her Christmas party invitations yet, and recorded the planned party on [[Big Kid]] and [[Activities and Ideas]].
 - No identifying details; school and class names and friends' names left out; nothing redacted.
+
+## [2026-12-09] capture | Planning for the move
+- Dad (2026-12-08) shared the family's planned move to a new state, likely in 2027, with timing depending on a parent's job change. Goal: help both kids, especially [[Big Kid]], with friends, a new school, a new house and a new neighborhood.
+- New topic page [[Moving Transition]]: the plan, Dad's goal, what to watch for in each kid (tied to Big Kid's recent worry about not knowing what's coming), what experts say, and steps for now, before, moving days and after. Expert advice from three web articles (Child Mind Institute, AACAP, Raising Children Network), linked on the page; not saved as sources yet.
+- Linked from [[Big Kid]], [[Little Kid]], [[Siblings]], [[Parenting Style]] (Dad's goals) and `user.md`. Updated `wiki/index.md`.
+- Kept generic on purpose: the destination city and region and both parents' work details were left out of the vault.

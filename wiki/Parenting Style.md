@@ -67,6 +67,7 @@ _Dad's interview (2026-12-03) and Mom's interview (2026-12-04) sit side by side 
 1. Helping the kids work through the fighting and not listening. See [[Siblings]] and [[Discipline]].
 2. Having quality, genuine time with each kid: real connection and some depth, not just silliness and teasing.
 3. (Added 2026-12-08) Getting [[Big Kid]] involved in service and charity, like volunteering at a nonprofit or a soup kitchen, and [[Little Kid]] once he's older. Grows out of hoping they'll be compassionate toward people with less. See [[Service and Charity]].
+4. (Added 2026-12-08) Being aware of and sensitive to how our planned move (a new state, likely in 2027) affects both kids, especially [[Big Kid]], and helping them with friends, a new school, a new house and a new neighborhood. See [[Moving Transition]].
 
 ## Mom's interview (2026-12-04)
 
@@ -138,4 +139,4 @@ _From the interview, not from a source._
 - Dad likes the Good Inside and Hi, Fam! channels as a whole; see Favorite channels in [[Resources]].
 - _Still wanted: books or articles on related consequences, follow-through, and staying calm, added to `raw-sources/`._
 
-Related: [[Discipline]], [[Big Feelings]], [[Siblings]], [[Big Kid]], [[Little Kid]]
+Related: [[Moving Transition]], [[Discipline]], [[Big Feelings]], [[Siblings]], [[Big Kid]], [[Little Kid]]

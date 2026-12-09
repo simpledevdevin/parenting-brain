@@ -40,6 +40,7 @@ Full notes in [[Parenting Style]]. Dad's interview (2026-12-03) and Mom's interv
   1. Help the kids work through the fighting and not listening.
   2. Have quality, genuine time with each kid: real connection with some depth, not only silliness and teasing.
 - **Dad (2026-12-08):** get [[Big Kid]] involved in service and charity, like volunteering at a nonprofit or a soup kitchen, and bring [[Little Kid]] in once he's older. See [[Service and Charity]].
+- **Dad (2026-12-08):** help both kids, especially [[Big Kid]], through our planned move to a new state (likely 2027, timing depends on a parent's job change): friends, a new school, a new house and a new neighborhood. See [[Moving Transition]].
 - **Mom (2026-12-04, next few months):** get better at how I respond to meltdowns and bad behavior.
 
 ## Lines I Won't Cross
