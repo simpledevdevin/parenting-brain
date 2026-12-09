@@ -12,6 +12,10 @@ Things to do together, outings, traditions and gift ideas for [[Big Kid]] and [[
 
 - 2026-12-04, Mom's interview ([[Big Kid]], 8): Quiet reading time together, Mom with coffee and Big Kid with foamed milk.
 
+## Service and giving
+
+- Dad's goal (2026-12-08): volunteering and service projects as a family, starting with [[Big Kid]]. Ideas by age on [[Service and Charity]].
+
 ## Traditions
 
 _Nothing yet._
@@ -20,4 +24,4 @@ _Nothing yet._
 
 _Nothing yet._
 
-Related: [[Parenting Style]], [[Siblings]]
+Related: [[Parenting Style]], [[Siblings]], [[Service and Charity]]

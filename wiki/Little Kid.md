@@ -35,6 +35,7 @@ _None yet. Each strategy page links back here._
 
 ## Notes over time
 
+- 2026-12-08 (age 3): Dad wants him to join the family's service and volunteering once he's a bit older; small tag-along jobs for now. See [[Service and Charity]].
 - 2026-12-04 (age 3): Mom's interview. A good afternoon: he naps or has quiet time, then plays with Mom or on his own, isn't easily irritated, and can focus on a task.
 - 2026-12-04 (age 3): Mom's interview. A hard afternoon: tantrums, refusing to nap, very needy, lots of whining. Once [[Big Kid]] gets home: fighting, doing little things to upset her, or overreacting to what she does to get a reaction.
 - 2026-12-04 (age 3): Mom's interview. He's fine when he wakes from his nap; the tricky stretch is about 4 pm to bedtime, and Mom thinks the biggest part is his sister getting home. He wants to interact with her, but if she meets him with an eye roll or an annoyed voice, it snowballs and they go back and forth. See [[Siblings]].

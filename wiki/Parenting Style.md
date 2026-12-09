@@ -66,6 +66,7 @@ _Dad's interview (2026-12-03) and Mom's interview (2026-12-04) sit side by side 
 
 1. Helping the kids work through the fighting and not listening. See [[Siblings]] and [[Discipline]].
 2. Having quality, genuine time with each kid: real connection and some depth, not just silliness and teasing.
+3. (Added 2026-12-08) Getting [[Big Kid]] involved in service and charity, like volunteering at a nonprofit or a soup kitchen, and [[Little Kid]] once he's older. Grows out of hoping they'll be compassionate toward people with less. See [[Service and Charity]].
 
 ## Mom's interview (2026-12-04)
 

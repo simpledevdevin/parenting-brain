@@ -71,3 +71,9 @@
 - Kept out on purpose: Mom's health, work, city and family-of-origin details beyond what she approved.
 - Mom answered after a really hard day and noted that may color her answers; flagged on [[Little Kid]].
 - Nothing identifying shared; nothing redacted.
+
+## [2026-12-08] capture | Dad's service and charity goal
+- Dad's new goal: get [[Big Kid]] involved in service and charity (volunteering at a nonprofit, soup kitchen), and [[Little Kid]] once he's older.
+- New topic page [[Service and Charity]] with the goal, why it matters, and age-appropriate ideas (general knowledge, no source yet).
+- Added the goal to `user.md` and [[Parenting Style]] (Dad), plus notes on [[Big Kid]], [[Little Kid]] and [[Activities and Ideas]]. Updated `wiki/index.md`.
+- No identifying details or specific local organizations; nothing redacted.

@@ -1,6 +1,6 @@
 # Wiki Index
 
-Every page in the wiki, grouped by category. Last updated 2026-12-04.
+Every page in the wiki, grouped by category. Last updated 2026-12-08.
 
 Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 
@@ -18,6 +18,7 @@ Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 - [[Daily Routines]]: Our weekday rhythm, mornings, getting dressed and evenings.
 - [[Food and Mealtimes]]: Sitting for family dinner and picky moments.
 - [[Sleep]]: Bedtimes, naps, staying in the room, early wake-ups.
+- [[Service and Charity]]: Dad's goal of volunteering and service projects with the kids, with age-appropriate ideas for each.
 
 ## Strategies
 
