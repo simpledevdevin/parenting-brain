@@ -94,3 +94,7 @@
 - Dad (2026-12-08): Big Kid already knows the family is moving at some point; we're transparent with her. She seems on board, will likely miss her good friends, and mostly lives in the present about it.
 - Updated [[Moving Transition]] (plan, what to watch for, steps for now, open questions, notes) and [[Big Kid]].
 - No identifying details; nothing redacted.
+
+## [2026-12-09] capture | Dad's biggest worry about the move
+- Dad (2026-12-08): his biggest worry is Big Kid leaving her good school, her core friend group and a few close friends.
+- Added it to [[Moving Transition]] with a new "Keeping her friendships going" section (before and after the move). No names of friends or the school; nothing redacted.

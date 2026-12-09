@@ -15,6 +15,27 @@ _Privacy: the vault keeps this generic on purpose. No city, region, address, sch
 - **Dad's goal (2026-12-08):** Be aware of and sensitive to how the move affects both kids, especially [[Big Kid]] because she's older, and help them through every part of it: making friends, a new school, a new house, a new neighborhood, and all the smaller changes that come with it.
 - Fits our shared hopes that the kids grow up resilient, able to handle hard things, and confident with people from all backgrounds. A move done with support is a real chance to practice that. See [[Parenting Style]].
 
+- **Dad's biggest worry (2026-12-08):** Big Kid has a really good school, a good core group of friends in her class, and a few really close friends. Dad feels bad making her leave them and worries that will be hard for her.
+  - _A kind note:_ feeling bad about it is a sign of how much you care, not a sign you're doing something wrong. Moving for the family's future is a normal, loving choice. Kids can grieve a move and still be okay, especially with a parent paying this much attention. She'll also take her cue from you: calm and sure helps her more than guilty.
+
+## Keeping her friendships going
+
+_Ideas from the sources below and general knowledge, not tried yet._
+
+**Before the move**
+- Let her name her closest friends and make a plan with each one: how they'll keep in touch, and what they'll do together before the move.
+- Plan a goodbye party or sleepover she helps organize (she loves planning parties). A goodbye is easier when it's a celebration, not just an ending.
+- Make a friendship book or memory box: photos, notes from friends, inside jokes. Get parents' contact info for her closest friends, so keeping in touch doesn't depend on the kids.
+- Give each close friend something to remember her by, and let them give her something too.
+
+**After the move**
+- **Regular video calls with one or two close friends,** on a set rhythm (every other weekend, for example), so she has something to count on. Parents can set these up until she can.
+- **Old-fashioned mail:** letters, drawings and small packages. Kids her age love getting mail, and it fits her artsy, writerly side.
+- **Shared things across the distance:** reading the same book and talking about it, watching the same movie on a call, or a shared drawing or story they add to.
+- **Visits, if we can:** a trip back, or a friend coming to stay during a school break. Something on the calendar gives her a date to look forward to.
+- **Old friends and new friends both count.** Keeping old friends doesn't get in the way of making new ones. Research and expert advice say having both is healthy. Watch only that calls don't replace trying in the new place.
+- **Expect the contact to change over time.** Some friendships will stay close and some will fade, which is normal at any age. Talk with her about that gently if it happens, without making it feel like a failure.
+
 ## What to watch for in each kid
 
 ### [[Big Kid]] (8)
@@ -106,6 +127,7 @@ _Ideas from the sources above, fitted to our kids. Not tried yet._
 
 - 2026-12-08 (Big Kid 8, Little Kid 3), Dad: Shared the plan to move to a new state, likely in 2027, with timing depending on a job change. Wants to be aware of how it will affect both kids, especially Big Kid, and help them with friends, school, the house and the neighborhood.
 - 2026-12-08 (Big Kid 8), Dad: Big Kid already knows we're moving at some point; we like to be transparent with her. She seems on board, though leaving her good friends here will probably be hard. She doesn't seem to think about it much day to day and is living in the present.
+- 2026-12-08, Dad: His biggest worry is her leaving a really good school, a good core group of friends in her class and a few really close friends. He feels bad about making her leave them. Added ideas under "Keeping her friendships going".
 
 ## Sources
 
