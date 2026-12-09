@@ -8,6 +8,7 @@ _Privacy: the vault keeps this generic on purpose. No city, region, address, sch
 
 - A planned move to a new state, likely in 2027. It could be as early as spring or later in the year; the timing depends on a parent's job change.
 - So for now the biggest unknown is **when**, not whether.
+- **What the kids know (2026-12-08, Dad):** [[Big Kid]] already knows we're moving at some point. We like to be transparent with her. She seems on board, and doesn't seem to think about it much day to day; she's living in the present. She has good friends here, and leaving them will likely be hard.
 
 ## Why it matters to us
 
@@ -18,7 +19,7 @@ _Privacy: the vault keeps this generic on purpose. No city, region, address, sch
 
 ### [[Big Kid]] (8)
 
-- **Uncertainty is her hard spot.** Recent notes show that not knowing what's coming, or waiting for something to be settled, is often harder for her than the thing itself (the surprise at dinner on 2026-12-03, the Wednesday class and the party guest list on 2026-12-08). An open-ended "sometime next year, depending on a job" is exactly that kind of wait. Expect worry to spike when the topic comes up without answers, and at bedtime.
+- **Uncertainty is her hard spot.** Recent notes show that not knowing what's coming, or waiting for something to be settled, is often harder for her than the thing itself (the surprise at dinner on 2026-12-03, the Wednesday class and the party guest list on 2026-12-08). Right now the move is far off and she seems calm about it (2026-12-08). Worry may show up once it gets concrete: when a date is set, the house goes on the market, or school comes up. Watch for it then, especially at bedtime.
 - **Friends and belonging.** At 8, friends matter a lot, and she's a social planner (the Christmas party). Leaving friends, and the neighbor kids she plays with out front, will likely be the biggest loss for her.
 - **Perfectionism at a new school.** A new school means new routines, new rules and maybe work that's taught differently. Not knowing the ropes can feel like failing to a kid who leans perfectionist.
 - **What she'll want:** information, a say in things, and a plan. She's analytical and likes to understand. She'll probably ask a lot of questions, some we can't answer yet.
@@ -57,8 +58,8 @@ _Ideas from the sources above, fitted to our kids. Not tried yet._
 
 ### Now, while the timing is unknown
 
-- **Decide together, as parents, what to tell the kids and when.** With Big Kid's worry about the unknown, one option is to tell her once there's something concrete (a job, a month), rather than living with "maybe" for months. If she already knows or overhears, tell her plainly instead.
-- **When we do talk about it, give her the knowns and a check-in date.** For example: "We're planning to move to a new state. We don't know when yet. Here's what we do know. We'll tell you as soon as we know more, and we'll talk about it again on Sunday." This is the same idea as the "tomorrow plan" and the set day for the party guest list: a wait with an end she can see. See [[Big Feelings]].
+- **Let her live in the present.** She knows and seems fine, so there's no need to bring it up often. Follow her lead: answer questions honestly when she asks, and keep telling her news as it comes, which fits how transparent we already are with her.
+- **When news comes, give her the knowns and what happens next.** For example: "Dad has an interview next month. We still don't know when we'll move. We'll tell you as soon as we know." If she starts to worry about the wait, give her a set day to talk about it again, the same idea as the "tomorrow plan" and the set day for the party guest list: a wait with an end she can see. See [[Big Feelings]].
 - **Keep a "move questions" notebook** she can write in any time. Questions we can't answer yet go in the notebook instead of looping at bedtime. Look at it together at the check-in.
 - **Keep it out of bedtime** as much as we can. If it comes up at night, write the worry down and promise a daytime talk. See [[Sleep]].
 - **Make memories here on purpose:** favorite places, a photo book or a "goodbye list" she makes of things to do before we go.
@@ -97,7 +98,7 @@ _Ideas from the sources above, fitted to our kids. Not tried yet._
 
 ## Open questions
 
-- When and how do we tell the kids? Do they know yet?
+- When and how do we tell [[Little Kid]]? (Probably a few weeks before, once there's a date.)
 - Will the move land mid-school-year or in the summer?
 - Which of Big Kid's activities will she most want to keep going in the new place?
 

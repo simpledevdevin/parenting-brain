@@ -89,3 +89,8 @@
 - New topic page [[Moving Transition]]: the plan, Dad's goal, what to watch for in each kid (tied to Big Kid's recent worry about not knowing what's coming), what experts say, and steps for now, before, moving days and after. Expert advice from three web articles (Child Mind Institute, AACAP, Raising Children Network), linked on the page; not saved as sources yet.
 - Linked from [[Big Kid]], [[Little Kid]], [[Siblings]], [[Parenting Style]] (Dad's goals) and `user.md`. Updated `wiki/index.md`.
 - Kept generic on purpose: the destination city and region and both parents' work details were left out of the vault.
+
+## [2026-12-09] capture | Big Kid already knows about the move
+- Dad (2026-12-08): Big Kid already knows the family is moving at some point; we're transparent with her. She seems on board, will likely miss her good friends, and mostly lives in the present about it.
+- Updated [[Moving Transition]] (plan, what to watch for, steps for now, open questions, notes) and [[Big Kid]].
+- No identifying details; nothing redacted.
