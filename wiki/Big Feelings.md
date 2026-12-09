@@ -32,6 +32,7 @@ Whining, meltdowns, frustration and stubbornness, and how we help the kids throu
 
 - 2026-12-04 (age 8), Mom: Long afternoon meltdown that started with a drawing tutorial not done exactly her way, then a "probably not" on an Elf on the Shelf. Repeated blowups, time-out in her room, came out calm and lost it again. Details on [[Big Kid]]. Mom's open question: when to let her out of her room, since letting her out early has set her off again.
 - 2026-12-04 (age 8), Mom's interview: Meltdowns are more likely when she doesn't get quiet time alone right after school to reset. A possible prevention step to test.
+- 2026-12-08 (age 8), Dad: Worry at bedtime about not remembering which Wednesday breakout class she starts with. She wanted us to check apps for the answer, and when we said it isn't online, she struggled to calm down. *Pattern:* uncertainty about what's next (a surprise, tomorrow's schedule) seems to load up big feelings for her. Details on [[Big Kid]]. See also [[Sleep]].
 
 ### How we respond
 
@@ -42,6 +43,7 @@ Whining, meltdowns, frustration and stubbornness, and how we help the kids throu
 - How to teach "feelings aren't bad, and they aren't you" at each age? For Little Kid (3), maybe naming it simply ("you're feeling mad"). For Big Kid (8), maybe noticing a frustration wave at the piano and watching it pass.
 
 - What helps Little Kid turn it around once he's dug in?
+- What helps Big Kid live with "I don't know yet" (about a schedule, a surprise, a test) without needing the answer right now? Ideas to try: a written "tomorrow plan" before bed, and agreeing on who she'll ask in the morning.
 - How to help Big Kid see hard things and mistakes as part of learning, not failing. (Dr. Becky's "track record" idea may help here; see above.)
 - What helps her with test stress? (Ask Mom, and maybe her teacher, in role terms only.)
 

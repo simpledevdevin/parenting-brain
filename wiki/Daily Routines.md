@@ -26,6 +26,8 @@ Weekday and weekend rhythms, mornings, getting dressed, transitions and evenings
 
 - 2026-12-04 (Big Kid, age 8), Mom's interview: A good after-school stretch: she shares about her day, then homework or a daily job (a habit we've slipped on the past few months), then play with her brother or the neighbor kids out front. She does better with quiet time alone first thing after school.
 
+- 2026-12-08 (Big Kid, age 8), Dad: Bedtime got derailed by worry over which Wednesday breakout class she starts with. Idea to try: a quick "tomorrow plan" check during the evening routine (earlier than lights out) so open questions about the next day surface while there's still time to settle them. See [[Big Kid]] and [[Sleep]].
+
 ## Not yet captured
 
 - Weekends.

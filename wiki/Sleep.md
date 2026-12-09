@@ -25,11 +25,13 @@ _No sources yet. Add one to `raw-sources/` to fill this in._
 - 2026-12-03 (age 8), Dad's interview:
   - In bed at 8 pm, then reads in bed, which is fine.
   - Often stays up too late reading with a flashlight, especially when we forget to tell her to stop.
+- 2026-12-08 (age 8), Dad: Hard time getting to sleep because she was worried about which breakout class she starts with Wednesday morning and couldn't find out. Worry about tomorrow can keep her up. Details on [[Big Kid]]; see [[Big Feelings]].
 
 ## Open questions
 
 - What helps a 3-year-old stay in his room after lights out?
 - A simple lights-out cue for Big Kid's reading (a set stop time or a timer) so it doesn't depend on us remembering.
+- A short wind-down step for Big Kid when she's worried about the next day, like a "tomorrow plan" note she writes before bed.
 - Is a later wake-up realistic, and would dropping or shortening the nap change bedtime?
 
 Related: [[Daily Routines]]

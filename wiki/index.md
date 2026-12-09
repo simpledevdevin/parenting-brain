@@ -6,7 +6,7 @@ Start with [[Big Kid]] and [[Little Kid]] for where each kid is right now.
 
 ## Kids
 
-- [[Big Kid]]: My daughter, 8 as of 2026-11. Confident reader and musician, leans perfectionist. Working on frustration and bickering with her brother.
+- [[Big Kid]]: My daughter, 8 as of 2026-11. Confident reader and musician, leans perfectionist. Working on frustration, worry about not knowing what's next, and bickering with her brother.
 - [[Little Kid]]: My son, 3 as of 2026-11. Sweet, silly, talkative preschooler. Stubborn streak, mealtimes and getting dressed are hard right now.
 - [[Siblings]]: How they get along: make-believe play works, correcting and bossing is hard.
 
